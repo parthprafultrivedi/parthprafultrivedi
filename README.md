@@ -3,7 +3,15 @@
 
 
 
+
+
+
+
 **Analytics Leader · Product Analytics · Data Science · Data Engineering · Applied AI**
+
+
+
+
 
 
 
@@ -13,7 +21,15 @@ Analytics products, data foundations and AI-enabled workflows that help teams ma
 
 
 
+
+
+
+
 ## What I work across
+
+
+
+
 
 
 
@@ -28,7 +44,15 @@ Analytics products, data foundations and AI-enabled workflows that help teams ma
 
 
 
+
+
+
+
 ## Selected work
+
+
+
+
 
 
 
@@ -39,45 +63,19 @@ A governed Analytics Assistant makes analytics easier to access through trusted 
 
 
 
+
+
+
+
 ### Data and AI tool strategy
 Evaluation of BI, LLM, RAG, agent and orchestration tools against real use cases, adoption, governance, cost, maintainability and team capability supports practical choices on what to standardise, what to test and where to avoid unnecessary platform spend.
 
 
 
 
+
+
+
+
 ### Decision-intelligence hackathon finalist
 Finalist in an ACKO internal innovation hackathon for a concept that brought data, models and automation together to recommend the next useful action across a customer lifecycle.
-
-
-
-
-## Topics I write and speak about
-
-
-
-
-Analytics operating models, metric governance, experimentation, semantic layers, AI evaluation, decision intelligence and the trade-offs behind data and AI strategy.
-
-
-
-
-## Certifications
-
-
-
-
-- SQL (Advanced) — HackerRank, 2022
-- SQL (Intermediate) — HackerRank, 2022
-- SQL (Basic) — HackerRank, 2020
-- Python — HackerRank, 2020
-- Google Data Studio — Google, 2020, expired
-
-
-
-
-**Learning next** — dbt, Microsoft Fabric, Agentic AI and AI Data Architecture.
-
-
-
-
-## Open source over the next 365 days
